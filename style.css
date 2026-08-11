@@ -1,0 +1,236 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', 'Segoe UI', Arial, sans-serif;
+  background-color: #fdf8f0;
+  background-image:
+    linear-gradient(#eee2c9 1px, transparent 1px);
+  background-size: 100% 2.1em;
+  color: #33302a;
+  line-height: 1.5;
+  padding: 24px 16px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #4a6b4d;
+}
+
+.subtitle {
+  color: #8a8578;
+  font-size: 0.95rem;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Cards for each section - slight tilt + shadow so it feels a bit hand-placed,
+   not a perfectly uniform grid */
+.note-form-section,
+.search-section,
+.notes-section {
+  background: #fffdf9;
+  border: 1px solid #ecdfc4;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(90, 70, 30, 0.06);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.note-form-section h2,
+.notes-section h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #4a6b4d;
+}
+
+#noteForm input,
+#noteForm textarea,
+#searchInput {
+  width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #e2d5b8;
+  border-radius: 7px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fffefb;
+  transition: border-color 0.15s ease;
+}
+
+#noteForm input:focus,
+#noteForm textarea:focus,
+#searchInput:focus {
+  outline: none;
+  border-color: #7fa17e;
+}
+
+#noteForm textarea {
+  resize: vertical;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.08s ease, background-color 0.15s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+#saveBtn {
+  background-color: #4a6b4d;
+  color: white;
+}
+
+#saveBtn:hover {
+  background-color: #3d5940;
+}
+
+#cancelBtn {
+  background-color: #efe7d4;
+  color: #55503f;
+}
+
+#cancelBtn:hover {
+  background-color: #e4d9bd;
+}
+
+.hidden {
+  display: none;
+}
+
+.error-msg {
+  color: #b3452f;
+  background: #fbeee9;
+  border: 1px solid #f0d3c6;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.88rem;
+  margin-bottom: 10px;
+}
+
+.error-msg:empty {
+  display: none;
+}
+
+/* Notes list */
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.note-card {
+  border: 1px solid #ecdfc4;
+  border-radius: 8px;
+  padding: 14px 16px;
+  background: #fffef9;
+  box-shadow: 0 2px 6px rgba(90, 70, 30, 0.05);
+}
+
+.note-card:nth-child(even) {
+  background: #fffcf4;
+}
+
+.note-card h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #3d3a30;
+  margin-bottom: 6px;
+  word-wrap: break-word;
+}
+
+.note-card p {
+  color: #55503f;
+  font-size: 0.92rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin-bottom: 10px;
+}
+
+.note-card .note-date {
+  font-size: 0.75rem;
+  color: #a39d89;
+  margin-bottom: 10px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.note-actions button {
+  font-size: 0.8rem;
+  padding: 7px 12px;
+}
+
+.edit-btn {
+  background-color: #eec96b;
+  color: #4a3c14;
+}
+
+.edit-btn:hover {
+  background-color: #e5ba49;
+}
+
+.delete-btn {
+  background-color: #d97a5f;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c96548;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #a39d89;
+  padding: 18px;
+  font-style: italic;
+}
+
+/* Responsive - stack nicely on small phone screens */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .note-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE	html>
+<html	lang="en">
+<head>
+		<meta	charset="UTF-8">
+		<meta	name="viewport"	content="width=device-width,	initial
+scale=1.0">
+		<title>My	Notes	App</title>
+		<link	rel="preconnect"	href="https://fonts.googleapis.com">
+		<link	href="https://fonts.googleapis.com/css2?
+family=Poppins:wght@500;600;700&family=Nunito:wght@400;600&display=swap"
+	rel="stylesheet">
+		<link	rel="stylesheet"	href="style.css">
+</head>
+<body>
+		<header>
+				<h1>	My	Notes</h1>
+				<p	class="subtitle">Write	it	down	before	you	forget	it.</p>
+		</header>
+		<main>
+				<!--	Form	for	adding	/	editing	a	note	-->
+				<section	class="note-form-section">
+						<h2	id="formTitle">Add	a	New	Note</h2>
+						<!--	error	message	shows	up	here	if	user	tries	to	save	an	
+empty	note	-->
+						<p	id="errorMsg"	class="error-msg"></p>
+						<form	id="noteForm">
+								<input	type="text"	id="titleInput"	placeholder="Note	
+title..."	/>
+								<textarea	id="contentInput"	placeholder="Write	your	note	
+here..."	rows="4"></textarea>
+								<div	class="form-buttons">
+										<button	type="submit"	id="saveBtn">Save	Note</button>
+										<button	type="button"	id="cancelBtn"	class="hidden">Cancel	
+Edit</button>
+								</div>
+						</form>
+				</section>
+				<!--	Search	bar	-->
+				<section	class="search-section">
+						<input	type="text"	id="searchInput"	placeholder="Search	notes	
+by	title	or	keyword..."	/>
+				</section>
+				<!--	Where	all	the	notes	get	displayed	-->
+				<section	class="notes-section">
+						<h2>Your	Notes</h2>
+						<div	id="notesList"	class="notes-list">
+								<!--	notes	get	added	here	by	JS	-->
+						</div>
+						<p	id="emptyMsg"	class="empty-msg	hidden">No	notes	yet.	Add	
+one	above!</p>
+				</section>
+		</main>
+<script	src="script.js"></script>
+</body>
+</html>
